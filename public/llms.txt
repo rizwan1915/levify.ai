@@ -1,0 +1,12 @@
+# Levify
+
+> Levify is an AI-first growth partner. Tagline: "Hire once, works forever." We help businesses get found, take every call, close more deals and automate the rest.
+
+## Services
+- [Custom AI Development](/services/custom-ai): AI agents, chatbots, workflow automation and retrieval-augmented (RAG) assistants built on a client's own data and connected to their existing tools.
+- [AI SEO](/services/ai-seo): ranking on Google and being cited in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. Includes GEO audits, technical SEO, schema and citable content.
+- [VoIP: WebX](/services/voip): cloud business phone system with local and toll-free numbers, IVR and routing, a browser and mobile softphone, call recording and AI call summaries.
+- [Real Estate CRM](/services/real-estate-crm): lead capture from portals, ads and WhatsApp, deal pipelines, AI listing matching, automated follow-ups and a built-in dialer.
+
+## Contact
+- [Book a strategy call](/#contact)
